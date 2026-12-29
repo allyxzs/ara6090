@@ -1,0 +1,10 @@
+name: ara6090
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Neighborhood Festivals & Traditions Curator — Organizer for the festival stall and community work party (ARA 6090, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6090:
+    main: src/main.cr
